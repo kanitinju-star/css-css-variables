@@ -29,3 +29,13 @@
   --font-2xl: 50px;
   --font-3xl: 100px;
 }
+
+.introduction {
+  background-color: var(--secondary-color);
+  padding: var(--padding-5);
+}
+
+.introduction h1 {
+  color: var(--branding-color);
+  font-size: var(--font-3xl);
+}
