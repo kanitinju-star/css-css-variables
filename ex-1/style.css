@@ -5,3 +5,33 @@
 }
 
 /* Start coding here */
+
+:root {
+    --Brandig-Color: #ff7f50;
+    --Secondary-Color: cornsilk;
+    --Highlight-Color: #d2691e;
+    --Muted-Color: #a9a9a9;
+    --margin-level1: 1px;
+    --margin-level2: 5px;
+    --margin-level3: 10px;
+    --margin-level4: 15px;
+    --margin-level5: 20px;
+    --padding-level1: 1px;
+    --padding-level2: 5px;
+    --padding-level3: 10px;
+    --padding-level4: 15px;
+    --padding-level5: 20px;
+    --size-small: 12px;
+    --size-medium: 16px;
+    --size-large: 20px;
+    --size-xlarge: 30px;
+    --size-xxlarge: 50px;
+    --size-xxxlarge: 100px;
+  }
+.introduction{
+  background-color: var(--Secondary-Color);
+}
+.introduction h1{
+  color: var(--Brandig-Color);
+  font-size: var(--size-xxxlarge);
+}
